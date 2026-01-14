@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm José Paulino 👋
 
-<!--
-**josepaulinog/josepaulinog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**WordPress Developer & Front-End Engineer** based in Miami, FL.
 
-Here are some ideas to get you started:
+15+ years building marketing websites, custom themes, and high-performance web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 🔧 WordPress development (themes, plugins, custom builds)
+- 💻 Front-end: HTML, CSS, JavaScript, React, Next.js
+- 🎨 UI/UX: Figma to code, responsive design, animations
+- 📈 SEO & performance optimization
+- 📧 Email development & marketing automation
+
+## Currently
+
+- 🏢 Web Developer at Perry Ellis International
+- 🔍 Open to new opportunities
+
+## Let's connect
+
+- 🌐 [josepaulino.com](https://www.josepaulino.com)
+- 📫 josepaulinog@gmail.com
